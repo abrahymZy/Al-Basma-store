@@ -1,6 +1,6 @@
 # Admin Interface Implementation Plan
 
-This document outlines the steps to build the administration system for the food delivery application (vegetables and fruits).
+This document outlines the steps to build the administration system for the  Al-Basma store application (vegetables and fruits).
 
 ## User Review Required
 > [!IMPORTANT]
@@ -22,7 +22,7 @@ This document outlines the steps to build the administration system for the food
 ---
 
 ### State Management layer
-#### [NEW] [admin_state.dart](file:///c:/Users/lenovo/Desktop/new/food/food_application/lib/state/admin_state.dart)
+#### [NEW] [admin_state.dart](lib/state/admin_state.dart)
 - Create a `ChangeNotifier` to manage the state of the Admin dashboard.
 - It will hold lists of `categories`, `products`, and `orders`.
 - Methods: `loadAllData()`, `addProduct()`, `editProduct()`, `deleteProduct()`, `addCategory()`, `changeOrderStatus()`.
@@ -30,26 +30,26 @@ This document outlines the steps to build the administration system for the food
 ---
 
 ### UI Layer: Login
-#### [MODIFY] [login_screen.dart](file:///c:/Users/lenovo/Desktop/new/food/food_application/lib/screens/login_screen.dart)
+#### [MODIFY] [login_screen.dart](lib/screens/login_screen.dart)
 - Check if inputs equal `admin` and `00000000`.
 - If true, navigate to `AdminMainScreen` instead of `MainScreen`.
 
 ---
 
 ### UI Layer: Admin Screens
-#### [NEW] [admin_main_screen.dart](file:///c:/Users/lenovo/Desktop/new/food/food_application/lib/screens/admin/admin_main_screen.dart)
+#### [NEW] [admin_main_screen.dart](lib/screens/admin/admin_main_screen.dart)
 - A dashboard with tiles/cards for "Manage Categories", "Manage Products", and "Manage Orders".
 
-#### [NEW] [manage_categories_screen.dart](file:///c:/Users/lenovo/Desktop/new/food/food_application/lib/screens/admin/manage_categories_screen.dart)
+#### [NEW] [manage_categories_screen.dart](lib/screens/admin/manage_categories_screen.dart)
 - List existing categories.
 - Functionality to add a new category with a custom icon. (Initial setup will suggest Vegetables and Fruits).
 
-#### [NEW] [manage_products_screen.dart](file:///c:/Users/lenovo/Desktop/new/food/food_application/lib/screens/admin/manage_products_screen.dart)
+#### [NEW] [manage_products_screen.dart](lib/screens/admin/manage_products_screen.dart)
 - List all products.
 - Edit existing product prices or names.
 - Add a new product (assigning a category from the existing list).
 
-#### [NEW] [manage_orders_screen.dart](file:///c:/Users/lenovo/Desktop/new/food/food_application/lib/screens/admin/manage_orders_screen.dart)
+#### [NEW] [manage_orders_screen.dart](lib/screens/admin/manage_orders_screen.dart)
 - Display all orders placed by users.
 - Display Order details (items, quantity).
 - Buttons to change status: "استلام الطلب" (Accept Order) -> "تم التوصيل" (Delivered).
@@ -60,7 +60,7 @@ This document outlines the steps to build the administration system for the food
 ### Manual Verification
 1. Open the app and enter `admin` / `00000000` in the Login Screen.
 2. Verify that Admin Dashboard opens.
-3. Go to Manage Categories and add "الخضروات" and "الفواكه".
+3. Go to Manage Categories and add "بناتي" and "رجالي".
 4. Go to Manage Products and add a product with a price.
 5. Log out, log in as a regular user, add the new product to the cart, and checkout.
 6. Log back in as `admin`, go to Manage Orders, see the new order, change its status to "تم التوصيل", and verify the status is updated.
