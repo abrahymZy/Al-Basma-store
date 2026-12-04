@@ -1,0 +1,25 @@
+{
+    "flutter": {
+        "platforms": {
+            "android": {
+                "default": {
+                    "projectId": "food-delivery-app-1c52f",
+                    "appId": "1:152339219485:android:e80e0c33d351e5f01eb2f4",
+                    "fileOutput": "android/app/google-services.json"
+                }
+            },
+            "dart": {
+                "lib/firebase_options.dart": {
+                    "projectId": "food-delivery-app-1c52f",
+                    "configurations": {
+                        "android": "1:152339219485:android:e80e0c33d351e5f01eb2f4",
+                        "ios": "1:152339219485:ios:4798a5d1a230881f1eb2f4",
+                        "macos": "1:152339219485:ios:4798a5d1a230881f1eb2f4",
+                        "web": "1:152339219485:web:3b22c65dccf9f36d1eb2f4",
+                        "windows": "1:152339219485:web:13b0715095eaa6cc1eb2f4"
+                    }
+                }
+            }
+        }
+    }
+}
