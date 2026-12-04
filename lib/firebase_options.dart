@@ -41,7 +41,7 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions web = FirebaseOptions(
-    apiKey: 'AIzaSyCL9ot5NacLDXm397Izf125J06BuaF72PM',
+    apiKey: 'fire_api_key_web',
     appId: '1:152339219485:web:3b22c65dccf9f36d1eb2f4',
     messagingSenderId: '152339219485',
     projectId: 'food-delivery-app-1c52f',
@@ -50,7 +50,7 @@ class DefaultFirebaseOptions {
   );
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyCAGVyW_I0Q-YlZNd1a4f6oji89ahi2kZE',
+    apiKey: 'fire_api_key',
     appId: '1:152339219485:android:e80e0c33d351e5f01eb2f4',
     messagingSenderId: '152339219485',
     projectId: 'food-delivery-app-1c52f',
@@ -58,7 +58,7 @@ class DefaultFirebaseOptions {
   );
 
   static const FirebaseOptions ios = FirebaseOptions(
-    apiKey: 'AIzaSyBXP-oFYfvFX9TUlnfrICiqPoVmJlTvHd4',
+    apiKey: 'fire_api_key_ios',
     appId: '1:152339219485:ios:4798a5d1a230881f1eb2f4',
     messagingSenderId: '152339219485',
     projectId: 'food-delivery-app-1c52f',
@@ -67,7 +67,7 @@ class DefaultFirebaseOptions {
   );
 
   static const FirebaseOptions macos = FirebaseOptions(
-    apiKey: 'AIzaSyBXP-oFYfvFX9TUlnfrICiqPoVmJlTvHd4',
+    apiKey: 'fire_api_key_macos',
     appId: '1:152339219485:ios:4798a5d1a230881f1eb2f4',
     messagingSenderId: '152339219485',
     projectId: 'food-delivery-app-1c52f',
@@ -76,7 +76,7 @@ class DefaultFirebaseOptions {
   );
 
   static const FirebaseOptions windows = FirebaseOptions(
-    apiKey: 'AIzaSyCL9ot5NacLDXm397Izf125J06BuaF72PM',
+    apiKey: 'fire_api_key_windows',
     appId: '1:152339219485:web:13b0715095eaa6cc1eb2f4',
     messagingSenderId: '152339219485',
     projectId: 'food-delivery-app-1c52f',
